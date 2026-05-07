@@ -1,10 +1,10 @@
 module github.com/berachain/beacon-kit/mod/chain-spec
 
-go 1.22.5
+go 1.23.0
 
 require (
 	github.com/berachain/beacon-kit/mod/primitives v0.0.0-20240705193247-d464364483df
-	github.com/stretchr/testify v1.9.0
+	github.com/stretchr/testify v1.10.0
 )
 
 require (
