@@ -1,6 +1,6 @@
 module github.com/berachain/beacon-kit/mod/primitives
 
-go 1.22.5
+go 1.25.0
 
 require (
 	github.com/berachain/beacon-kit/mod/chain-spec v0.0.0-20240703145037-b5612ab256db
@@ -12,7 +12,7 @@ require (
 	github.com/minio/sha256-simd v1.0.1
 	github.com/prysmaticlabs/gohashtree v0.0.4-beta
 	github.com/stretchr/testify v1.9.0
-	golang.org/x/sync v0.7.0
+	golang.org/x/sync v0.20.0
 )
 
 require (
