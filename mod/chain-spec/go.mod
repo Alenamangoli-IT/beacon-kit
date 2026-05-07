@@ -1,6 +1,6 @@
 module github.com/berachain/beacon-kit/mod/chain-spec
 
-go 1.22.5
+go 1.25.0
 
 require (
 	github.com/berachain/beacon-kit/mod/primitives v0.0.0-20240705193247-d464364483df
